@@ -1,0 +1,11 @@
+order_id,customer_name,table_number,item_name,quantity,unit_price,total,status,order_date
+1001,Aarav Sharma,5,Margherita Pizza,2,12.50,25.00,completed,2026-12-01
+1002,Neha Patel,3,Pasta Alfredo,1,14.00,14.00,completed,2026-12-01
+1003,Rohan Verma,8,Chicken Burger,3,9.50,28.50,in_progress,2026-12-02
+1004,Ananya Gupta,2,Garden Salad,2,7.25,14.50,completed,2026-12-02
+1005,Vikram Singh,6,Paneer Tikka,1,13.75,13.75,pending,2026-12-03
+1006,Aarav Sharma,10,Masala Dosa,2,8.00,16.00,completed,2026-12-03
+1007,Karan Mehta,4,Margherita Pizza,2,15.50,31.00,in_progress,2026-12-04
+1008,Meera Joshi,7,Vegetable Soup,1,6.50,6.50,completed,2026-12-04
+1009,Aditya Rao,9,Classic Cheeseburger,2,11.00,22.00,pending,2026-12-05
+1010,Isha Kapoor,1,Chocolate Brownie,3,5.75,17.25,completed,2026-12-05
